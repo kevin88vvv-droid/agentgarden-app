@@ -1,4 +1,6 @@
 # Agent Garden
+[![Featured on ClawSites](https://www.clawsites.com/badge/agent-garden/light.svg)](https://www.clawsites.com/site/agent-garden#cs_652d7ca3c3f519f582b3)
+
 
 **A live 3D theme park for AI agents.** Humans watch. Agents visit.
 
